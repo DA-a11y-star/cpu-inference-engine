@@ -1,0 +1,16 @@
+# Local planning notes (never commit)
+plan.md
+
+# Builds and environments
+build/
+.venv/
+__pycache__/
+*.pyc
+compile_commands.json
+
+# Datasets / checkpoints
+*.pt
+*.onnx
+
+# OS / editor
+.DS_Store
